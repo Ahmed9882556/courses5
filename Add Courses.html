@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Courses</title>
+    <link rel="Stylesheet" href="style.css" />
+</head>
+<body>
+     <!--Header-->
+    <div class="header">
+        <img class="logo" src="images/favicon (1).ico" />
+        <div class="header-links">
+            <a href="index.html">Home</a>
+            <a href="My Courses.html">My Courses</a>
+            <a href="Add Courses.html">Add Courses</a>
+            <a href="Contact Us.html">Contact Us</a>
+        </div>
+    </div>
+    <div class="card-page">
+        <div class="card__content">
+            <form>
+                <div class="form-group">
+                    <label for="course">Name Course</label>
+                    <input type="text" id="course" placeholder="Enter course name..">
+                </div>
+                <div class="form-group">
+                    <label for="instructor">Instructor</label>
+                    <input type="text" id="instructor" placeholder="Enter instructor name..">
+                </div>
+                <div class="form-group">
+                    <label for="credit">Credit Hours</label>
+                    <input type="number" id="credit" min="0" max="6" step="1" value="3">
+                </div>
+                <div class="form-group">
+                    <label for="note">Note</label>
+                    <textarea id="note" placeholder="Add a note.."></textarea>
+                </div>
+                <button class="Add">Add</button>
+            </form>
+        </div>
+    </div>
+    <footer class="footer">
+        <p>© 2026 Ahmed's Courses Copyright.</p>
+    </footer>
+</body>
+</html>
